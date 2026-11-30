@@ -326,23 +326,29 @@
 </section>
 
 <section id="regalos" style="background:#fdfbf7;padding:clamp(4.5rem,11vh,7.5rem) clamp(1rem,5vw,3rem)">
-  <div style="max-width:720px;margin:0 auto;text-align:center">
+  <div style="max-width:880px;margin:0 auto;text-align:center">
     <div data-rv="true" style="display:flex;flex-direction:column;align-items:center">
       <p style="font-size:.62rem;letter-spacing:.38em;text-indent:.38em;text-transform:uppercase;color:#9b5f31">Mesa de regalos</p>
       <h2 style="font-family:'Pinyon Script',cursive;font-size:clamp(2.4rem,6vw,3.8rem);color:#4b4f53;margin:.7rem 0 1.2rem">¿Nuestro regalo?</h2>
-      <p style="font-size:.95rem;line-height:1.8;color:#6e6862;max-width:42ch">Tu compañía en nuestro matrimonio es nuestro mejor regalo. Si además quieres sorprendernos con un detalle, te dejamos nuestra lista de novios en París.</p>
-      <a href="{{ listaUrl }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.6rem;margin-top:1.8rem;background:#6f7046;color:#fdfbf7;padding:.95rem 1.5rem;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;border-radius:999px" style-hover="background:#565733">Ver lista de novios</a>
-      <p style="font-size:.95rem;line-height:1.8;color:#6e6862;max-width:42ch;margin-top:2.4rem">O si prefieres, también puedes hacernos una transferencia:</p>
-      <div style="margin-top:1rem;border:1px solid rgba(198,142,74,.35);border-radius:14px;padding:1.4rem 1.8rem;font-size:.9rem;line-height:1.9;color:#4b4f53;text-align:left">
-        <div><span style="color:#9b5f31">Nombre:</span> Felipe Fache</div>
-        <div><span style="color:#9b5f31">RUT:</span> 19.523.253-9</div>
-        <div><span style="color:#9b5f31">Banco:</span> Banco Edwards</div>
-        <div><span style="color:#9b5f31">Tipo de cuenta:</span> Cuenta Corriente</div>
-        <div><span style="color:#9b5f31">N° de cuenta:</span> 00-006-20025-07</div>
-        <div><span style="color:#9b5f31">Correo:</span> felipefache@gmail.com</div>
-        <div style="text-align:center;margin-top:1.1rem">
-          <button type="button" onClick="{{ copyAll }}" aria-live="polite" style="display:inline-flex;align-items:center;gap:.5rem;background:none;border:1px solid rgba(155,95,49,.4);color:#9b5f31;padding:.6rem 1.15rem;font-family:inherit;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;border-radius:999px;cursor:pointer" style-hover="background:rgba(155,95,49,.08)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>{{ copyAllLabel }}</button>
+      <p style="font-size:.95rem;line-height:1.8;color:#6e6862;max-width:46ch">Tu compañía en nuestro matrimonio es nuestro mejor regalo. Si además quieres sorprendernos con un detalle, te dejamos dos opciones.</p>
+    </div>
+    <div data-rv="true" style="margin-top:clamp(2rem,5vh,2.8rem);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem;text-align:center">
+      <div style="border:1px solid rgba(198,142,74,.35);border-radius:14px;padding:1.8rem 1.6rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;background:#fffdf9">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.5rem;color:#4b4f53;margin:0">Lista de novios</h3>
+        <p style="font-size:.9rem;line-height:1.8;color:#6e6862;max-width:30ch;margin:0">Elige un regalo de nuestra lista en París.</p>
+        <a href="{{ listaUrl }}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:.6rem;margin-top:.4rem;background:#6f7046;color:#fdfbf7;padding:.95rem 1.5rem;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;border-radius:999px" style-hover="background:#565733">Ver lista de novios</a>
+      </div>
+      <div style="border:1px solid rgba(198,142,74,.35);border-radius:14px;padding:1.8rem 1.6rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.9rem;background:#fffdf9">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-weight:400;font-size:1.5rem;color:#4b4f53;margin:0">Transferencia</h3>
+        <div style="font-size:.88rem;line-height:1.85;color:#4b4f53;text-align:left">
+          <div><span style="color:#9b5f31">Nombre:</span> Felipe Fache</div>
+          <div><span style="color:#9b5f31">RUT:</span> 19.523.253-9</div>
+          <div><span style="color:#9b5f31">Banco:</span> Banco Edwards</div>
+          <div><span style="color:#9b5f31">Tipo de cuenta:</span> Cuenta Corriente</div>
+          <div><span style="color:#9b5f31">N° de cuenta:</span> 00-006-20025-07</div>
+          <div><span style="color:#9b5f31">Correo:</span> felipefache@gmail.com</div>
         </div>
+        <button type="button" onClick="{{ copyAll }}" aria-live="polite" style="display:inline-flex;align-items:center;gap:.5rem;background:none;border:1px solid rgba(155,95,49,.4);color:#9b5f31;padding:.6rem 1.15rem;font-family:inherit;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;border-radius:999px;cursor:pointer" style-hover="background:rgba(155,95,49,.08)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>{{ copyAllLabel }}</button>
       </div>
     </div>
   </div>
