@@ -340,6 +340,9 @@
         <div><span style="color:#9b5f31">Tipo de cuenta:</span> Cuenta Corriente</div>
         <div><span style="color:#9b5f31">N° de cuenta:</span> 00-006-20025-07</div>
         <div><span style="color:#9b5f31">Correo:</span> felipefache@gmail.com</div>
+        <div style="text-align:center;margin-top:1.1rem">
+          <button type="button" onClick="{{ copyAll }}" aria-live="polite" style="display:inline-flex;align-items:center;gap:.5rem;background:none;border:1px solid rgba(155,95,49,.4);color:#9b5f31;padding:.6rem 1.15rem;font-family:inherit;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;border-radius:999px;cursor:pointer" style-hover="background:rgba(155,95,49,.08)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>{{ copyAllLabel }}</button>
+        </div>
       </div>
     </div>
   </div>
@@ -491,11 +494,11 @@ class Component extends DCLogic {
   renderVals(){
     const copy = (v)=>()=>{ if(navigator.clipboard) navigator.clipboard.writeText(v); };
     const cuenta = [
+      {k:"Nombre", v:this.props.titular ?? "Felipe Fache"},
+      {k:"RUT", v:this.props.rut ?? "19.523.253-9"},
       {k:"Banco", v:this.props.banco ?? "Banco Edwards"},
       {k:"Tipo de cuenta", v:"Cuenta Corriente"},
-      {k:"N° de cuenta", v:this.props.numeroCuenta ?? "00-024-13435-10"},
-      {k:"RUT", v:this.props.rut ?? "19.523.253-9"},
-      {k:"Titular", v:this.props.titular ?? "Felipe Fache"},
+      {k:"N° de cuenta", v:this.props.numeroCuenta ?? "00-006-20025-07"},
       {k:"Correo", v:this.props.correo ?? "felipefache@gmail.com"}
     ].map(r=>({...r, copy: copy(r.v)}));
 
